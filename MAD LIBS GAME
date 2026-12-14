@@ -32,7 +32,7 @@ int main() {
   adjective3[strlen(adjective3)-1] = '\0';
   
 printf("\nToday I went to a %s zoo.\n", adjective1);
-printf("In an exhibit, I say a %s.\n", noun);
+printf("In an exhibit, I saw a %s.\n", noun);
 printf("%s was %s and %s!\n", noun, adjective2, verb);
 printf("I was %s!\n", adjective3);
 
