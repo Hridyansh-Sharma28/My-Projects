@@ -27,7 +27,7 @@ else if(choice ==2){
     // Pounds to kilograms
     printf("Enter the weight in pounds : \n");
     scanf("%f",&pounds);
-    pounds = pounds /  2.20462;
+    kilograms = pounds /  2.20462;
     printf("%.2f pounds is equal to %.2f kilograms\n", pounds, kilograms);
 }
 else {
