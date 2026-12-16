@@ -1,0 +1,40 @@
+#include<stdio.h>
+
+
+int main () {
+
+    // TEMPERATURE CONVERSATION PROGRAM
+
+    char choice = '\0';
+    float fahrenheit = 0.0f;
+    float celsius = 0.0f;
+
+    printf("Temperature Conversation Program\n");
+    printf("1) Celsius to Fahrenheitt\n");
+    printf("2) Farenheit to Celsius\n");
+    printf("Is the temperature in Celsius (1) or Fahrenheit (2)?:");
+    scanf("%c",&choice);
+
+    if (choice =='1') {
+        // C TO F
+        printf("Enter the temperature in Celsius : \n");
+        scanf("%f",&celsius);
+        fahrenheit = (celsius *9/5)+32 ; 
+        // Celsius to Fahrenheit
+        printf("%.1f Celsius is equal to %.1f Fahrenheit\n", celsius , fahrenheit);
+    }
+    else if(choice == '2'){
+        // F TO C
+        printf("Enter the temperature in Fahrenheit : \n");
+        scanf("%f",&fahrenheit);
+        celsius = (fahrenheit-32)* 5 / 9;
+        // Fahrenheit to Clesius
+        printf("%.1f Fahrenheit is equal to %.1f Celsius\n", fahrenheit , celsius);
+    }
+    else{
+         printf("Invalid choice! Please select C or F\n");
+    }
+
+
+return 0;
+}
